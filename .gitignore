@@ -1,0 +1,5 @@
+jdbc-project/out/
+jdbc-project/lib/
+springboot-project/target/
+springboot-project/.mvn/wrapper/maven-wrapper.jar
+*.class
